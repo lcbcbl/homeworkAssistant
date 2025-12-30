@@ -1,0 +1,8 @@
+time="2025-12-26 16:11:42" level=error msg="JWT解析错误: token has invalid claims: token is expired"
+time="2025-12-26 16:11:42" level=error msg="JWT解析错误: token has invalid claims: token is expired"
+time="2025-12-26 16:11:42" level=info msg="GET | 401 |      1.0336ms |             ::1 | /api/v1/classes"
+time="2025-12-26 16:11:42" level=info msg="GET | 401 |      1.0336ms |             ::1 | /api/v1/assignments/pending"
+time="2025-12-26 16:11:42" level=error msg="JWT解析错误: token has invalid claims: token is expired"
+time="2025-12-26 16:11:42" level=info msg="GET | 401 |            0s |             ::1 | /api/v1/classes"
+time="2025-12-26 16:11:42" level=error msg="JWT解析错误: token has invalid claims: token is expired"
+time="2025-12-26 16:11:42" level=info msg="GET | 401 |      1.5462ms |             ::1 | /api/v1/assignments/pending"
